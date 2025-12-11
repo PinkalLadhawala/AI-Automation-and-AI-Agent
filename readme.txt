@@ -1,1 +1,1 @@
-This repository id for image nad video classification.
+This repository id for AI Automation and AI Agent.
